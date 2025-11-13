@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechCon 2025 Event Schedule</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>TechCon 2025 Event Schedule</h1>
+        <div class="header-controls">
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search events..." aria-label="Search events">
+            </div>
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="Talk">Talks</button>
+                <button class="filter-btn" data-filter="Workshop">Workshops</button>
+                <button class="filter-btn" data-filter="Keynote">Keynotes</button>
+                <button class="filter-btn" data-filter="Panel">Panels</button>
+                <button class="filter-btn" data-filter="Social">Social</button>
+            </div>
+            <button id="theme-toggle" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="events-container" id="events-container" aria-live="polite">
+            <!-- Events will be dynamically generated here -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Tech Conference. All rights reserved.</p>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
